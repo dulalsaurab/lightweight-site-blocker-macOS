@@ -1,5 +1,5 @@
 
-# siteblock
+# siteblock 
 
 A lightweight, self-hosted website blocker for macOS that keeps distracting sites
 unreachable during your work hours. It combines an `/etc/hosts` block with a `pf`
@@ -14,8 +14,6 @@ By default it blocks **Twitter/X, Reddit, and Instagram**, **Mon–Fri 08:00–1
 - During the block window the script:
   - rewrites a managed section of `/etc/hosts` to point blocked domains at `0.0.0.0`/`::`, and
   - adds a `pf` firewall rule that drops packets to the IPs those dom
-
-https://github.com/user-attachments/assets/a0a19ef3-2777-44b4-9596-d2be5c22c999
 
 ains resolve to.
     This backstop means editing `/etc/hosts` or using DNS-over-HTTPS in the browser
@@ -146,3 +144,8 @@ sudo dscacheutil -flushcache
 
 Quit the menu-bar app and delete `SiteblockToggle.app` and the
 `~/.siteblock-*` flag files.
+
+
+Demo
+
+https://github.com/user-attachments/assets/a0a19ef3-2777-44b4-9596-d2be5c22c999
