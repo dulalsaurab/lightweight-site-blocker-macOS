@@ -1,0 +1,10 @@
+# Default macOS pf ruleset plus the siteblock anchor.
+# Loaded by /usr/local/sbin/siteblock.sh during block hours.
+scrub-anchor "com.apple/*"
+nat-anchor "com.apple/*"
+rdr-anchor "com.apple/*"
+dummynet-anchor "com.apple/*"
+anchor "com.apple/*"
+load anchor "com.apple" from "/etc/pf.anchors/com.apple"
+anchor "siteblock"
+load anchor "siteblock" from "/etc/pf.anchors/siteblock"

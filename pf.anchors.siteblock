@@ -1,0 +1,2 @@
+table <siteblock> persist
+block drop out quick proto { tcp, udp } from any to <siteblock>

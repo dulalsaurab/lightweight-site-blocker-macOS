@@ -1,0 +1,15 @@
+# Build artifacts
+*.o
+*.swiftmodule
+SiteblockToggle.app/
+SiteblockToggle/SiteblockToggle
+build/
+DerivedData/
+
+# macOS
+.DS_Store
+
+# Runtime flag files (live in $HOME, not the repo, but ignore if generated here)
+.siteblock-disabled
+.siteblock-force
+.siteblock-extra-domains
